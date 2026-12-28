@@ -28,3 +28,7 @@ jobs:
           jq -e '.mcpServers' plugins/livetennisapi/.mcp.json > /dev/null
       - name: Truthcheck
         run: sh scripts/truthcheck.sh
+      # The tool count and table are written from tools.manifest.json (27 Dec 2026).
+      # Typed by hand they read 12 while the hosted server had 25. Committed files only.
+      - name: Tool blocks match the manifest
+        run: node scripts/sync-tools.mjs --check
