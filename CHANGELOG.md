@@ -3,6 +3,20 @@
 All notable changes to this plugin are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.1] - 2026-12-28
+
+### Changed
+- The tool table and the tool count are written from `tools.manifest.json` by
+  `scripts/sync-tools.mjs`. CI fails when they are stale or when a count is
+  typed by hand. The table lists the 25 tools the hosted endpoint serves.
+- The hosted endpoint serves the same tools as the npm package. The note under
+  1.1.0 that it serves 12 is out of date. The plans table and the plugin
+  manifest now name the archive, rankings, player records, in-play statistics
+  and charting, and carry no tool count.
+- `tools.manifest.json` is the file the hosted server serves at
+  `https://mcp.livetennisapi.com/tools.json`. `node scripts/sync-tools.mjs --fetch`
+  refreshes it from there.
+
 ## [1.1.0] - 2026-08-07
 
 ### Added
