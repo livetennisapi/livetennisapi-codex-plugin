@@ -1,6 +1,6 @@
 {
   "name": "livetennisapi",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Live tennis scores, fixtures, players, rankings, results, odds and model analysis from the Live Tennis API, as read-only MCP tools.",
   "author": {
     "name": "Live Tennis API",

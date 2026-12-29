@@ -3,6 +3,20 @@
 All notable changes to this plugin are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.2] - 2026-12-30
+
+### Changed
+- `get_match_events`, `get_match_odds`, `get_rankings` and `player_stats` need
+  Ultra. The Live Tennis API moved match events, market prices, the rankings
+  listing and player records from Pro to Ultra on 30 December 2026. A Pro
+  subscription that was active when the change took effect keeps these while
+  it runs.
+  The tool table and the plans table say so. PRO now reads BASIC's data with
+  more requests.
+- `tools.manifest.json` is the file the hosted server serves from
+  `livetennisapi-mcp` 1.7.4. The tool count stays 25.
+- The README no longer names a plan for an always-on dashboard.
+
 ## [1.1.1] - 2026-12-28
 
 ### Changed
