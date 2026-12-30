@@ -1,12 +1,24 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/livetennisapi/.github/main/profile/banner.jpg" alt="Live Tennis API" width="640">
+
 # Live Tennis API — Codex plugin
 
-[![ci](https://github.com/livetennisapi/livetennisapi-codex-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/livetennisapi/livetennisapi-codex-plugin/actions/workflows/ci.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+**Codex plugin for the [Live Tennis API](https://livetennisapi.com).**
 
 Live tennis scores, fixtures, players, results, rankings, odds and model analysis for
 [OpenAI Codex](https://developers.openai.com/codex/), via the hosted
 [Live Tennis API](https://livetennisapi.com/) MCP server. It covers ATP, WTA,
 Challenger, ITF and juniors.
+
+[![ci](https://github.com/livetennisapi/livetennisapi-codex-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/livetennisapi/livetennisapi-codex-plugin/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[**Documentation**](https://docs.livetennisapi.com) · [**Pricing**](https://livetennisapi.com/pricing) · [**Get a free API key**](https://livetennisapi.com/subscribe/free)
+
+</div>
+
+---
 
 Nothing to install. The server is hosted at `https://mcp.livetennisapi.com/mcp`
 and Codex talks to it over streamable HTTP. The same server runs locally over
